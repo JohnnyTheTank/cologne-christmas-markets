@@ -1,6 +1,6 @@
 # Cologne at Christmas
 
-A mobile-first map of Cologne's 2026 Christmas markets. Coordinates are stored in `cologne-markets.json`; no geocoding service or API key is required at runtime. Map tiles are served by CARTO using OpenStreetMap data and require an internet connection. Geolocation requires HTTPS or localhost and browser permission. Distances are straight-line distances, while navigation links request walking directions.
+A mobile-first map of Cologne's 2026 Christmas markets. Coordinates are stored in `cologne-markets.json`; no geocoding service or API key is required at runtime. Map tiles are served by OpenStreetMap and require an internet connection. Geolocation requires HTTPS or localhost and browser permission. Distances are straight-line distances, while navigation links request walking directions.
 
 ## Development
 
