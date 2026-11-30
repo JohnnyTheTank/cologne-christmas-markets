@@ -1,0 +1,152 @@
+{
+  "season": 2026,
+  "markets": [
+    {
+      "id": 1,
+      "name": "Cathedral Christmas Market",
+      "address": "Roncalliplatz, Köln, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=Roncalliplatz%2C%20K%C3%B6ln%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=Roncalliplatz%2C%20K%C3%B6ln%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        50.9402488,
+        6.9579875
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Heinzels Wintermärchen – Alter Markt",
+      "address": "Alter Markt, Köln, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=Alter%20Markt%2C%20K%C3%B6ln%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=Alter%20Markt%2C%20K%C3%B6ln%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        50.9386483,
+        6.9601872
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Heinzels Wintermärchen – Ice Rink",
+      "address": "Heumarkt, Köln, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=Heumarkt%2C%20K%C3%B6ln%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=Heumarkt%2C%20K%C3%B6ln%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        50.9352392,
+        6.9576027
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Market of Angels",
+      "address": "Neumarkt, Köln, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=Neumarkt%2C%20K%C3%B6ln%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=Neumarkt%2C%20K%C3%B6ln%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        50.9360383,
+        6.9476587
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Nikolausdorf",
+      "address": "Rudolfplatz, Köln, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=Rudolfplatz%2C%20K%C3%B6ln%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=Rudolfplatz%2C%20K%C3%B6ln%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        50.9366652,
+        6.9398945
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Harbour Christmas Market",
+      "address": "Im Zollhafen 1, Köln, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=Im%20Zollhafen%201%2C%20K%C3%B6ln%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=Im%20Zollhafen%201%2C%20K%C3%B6ln%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        50.93118,
+        6.9646504
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Stadtgarten Christmas Market",
+      "address": "Venloer Straße 40, Köln, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=Venloer%20Stra%C3%9Fe%2040%2C%20K%C3%B6ln%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=Venloer%20Stra%C3%9Fe%2040%2C%20K%C3%B6ln%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        50.9429863,
+        6.9351599
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Heavenue",
+      "address": "Friesenplatz, Köln, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=Friesenplatz%2C%20K%C3%B6ln%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=Friesenplatz%2C%20K%C3%B6ln%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        50.940569,
+        6.9399678
+      ]
+    },
+    {
+      "id": 9,
+      "name": "St. Aposteln Christmas Market",
+      "address": "Neumarkt 30, Köln, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=Neumarkt%2030%2C%20K%C3%B6ln%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=Neumarkt%2030%2C%20K%C3%B6ln%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        50.9366059,
+        6.9449926
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Santa’s Christmas Market",
+      "address": "Im Mediapark, Köln, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=Im%20Mediapark%2C%20K%C3%B6ln%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=Im%20Mediapark%2C%20K%C3%B6ln%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        50.948559,
+        6.9463562
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Vringsadvent",
+      "address": "Chlodwigplatz, Köln, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=Chlodwigplatz%2C%20K%C3%B6ln%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=Chlodwigplatz%2C%20K%C3%B6ln%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        50.9215557,
+        6.9594786
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Cologne-West Christmas Market",
+      "address": "Venloer Straße 769, Köln, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=Venloer%20Stra%C3%9Fe%20769%2C%20K%C3%B6ln%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=Venloer%20Stra%C3%9Fe%20769%2C%20K%C3%B6ln%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        50.9809621,
+        6.8428656
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Sülzer Weihnachtsdorf",
+      "address": "Elisabeth-von-Mumm-Platz, Köln, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=Elisabeth-von-Mumm-Platz%2C%20K%C3%B6ln%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=Elisabeth-von-Mumm-Platz%2C%20K%C3%B6ln%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        50.9152238,
+        6.9187365
+      ]
+    }
+  ],
+  "sources": [
+    "https://christmas-market.org/cologne-christmas-market-map/",
+    "https://visitcologne.co.uk/map/"
+  ]
+}
