@@ -5,3 +5,7 @@
 
 /* Soften the standard OSM palette while keeping labels and markers clear. */
 .leaflet-tile-pane { filter: saturate(.62) sepia(.14) brightness(1.04); }
+@media (max-width: 699px) {
+  .sheet:not(.expanded):not(.detail) { height: 30vh; min-height: 200px; }
+  .map-actions { bottom: calc(30vh + 20px); }
+}
