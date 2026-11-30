@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cologne-christmas.swninja.dev/sitemap.xml
