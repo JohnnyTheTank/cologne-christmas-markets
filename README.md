@@ -6,6 +6,8 @@ A mobile-first map of Cologne's 2026 Christmas markets. Coordinates are stored i
 
 The app can be installed from a supported browser. Its interface and market data are available offline after the first visit; map tiles and walking directions require an internet connection.
 
+The live site uses the self-hosted Umami instance at `analytics.swninja.dev` for page-view analytics. Tracking is restricted to the production domain.
+
 ## Development
 
 ```sh
