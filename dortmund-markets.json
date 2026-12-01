@@ -1,0 +1,121 @@
+{
+  "season": 2026,
+  "city": "Dortmund",
+  "description": "Ten locations within the Dortmund Weihnachtsstadt, 19 November–30 December 2026. Some locations are approximate.",
+  "sources": [
+    "https://www.weihnachtsstadt-do.de/standplaene-1",
+    "https://www.dortmund.de/newsroom/nachrichten-dortmund.de/neues-aus-der-weihnachtsstadt-gluehweintasse-baumschmuck-und-programm.html"
+  ],
+  "markets": [
+    {
+      "id": 14,
+      "name": "Weihnachtsstadt – Katharinentor",
+      "address": "Katharinenstraße, Dortmund, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=Katharinenstra%C3%9Fe%2C%20Dortmund%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=Katharinenstra%C3%9Fe%2C%20Dortmund%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        51.5162261,
+        7.4598202
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Weihnachtsstadt – Kampstraße",
+      "address": "Kampstraße, Dortmund, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=Kampstra%C3%9Fe%2C%20Dortmund%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=Kampstra%C3%9Fe%2C%20Dortmund%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        51.5151912,
+        7.4613414
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Weihnachtsstadt – Platz von Netanya",
+      "address": "Platz von Netanya, Dortmund, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=Platz%20von%20Netanya%2C%20Dortmund%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=Platz%20von%20Netanya%2C%20Dortmund%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        51.5145997,
+        7.4642005
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Weihnachtsstadt – Petrikirchplatz",
+      "address": "Petrikirche, Westenhellweg, Dortmund, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=Petrikirche%2C%20Westenhellweg%2C%20Dortmund%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=Petrikirche%2C%20Westenhellweg%2C%20Dortmund%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        51.5145,
+        7.4635
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Weihnachtsstadt – Hansaplatz",
+      "address": "Hansaplatz, Dortmund, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=Hansaplatz%2C%20Dortmund%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=Hansaplatz%2C%20Dortmund%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        51.5129726,
+        7.464579
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Weihnachtsstadt – Alter Markt",
+      "address": "Alter Markt, Dortmund, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=Alter%20Markt%2C%20Dortmund%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=Alter%20Markt%2C%20Dortmund%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        51.5137373,
+        7.4660322
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Weihnachtsstadt – Reinoldikirchplatz",
+      "address": "St. Reinoldi, Ostenhellweg 2, Dortmund, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=St.%20Reinoldi%2C%20Ostenhellweg%202%2C%20Dortmund%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=St.%20Reinoldi%2C%20Ostenhellweg%202%2C%20Dortmund%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        51.5147438,
+        7.467655
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Weihnachtsstadt – Platz von Leeds",
+      "address": "Platz von Leeds, Dortmund, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=Platz%20von%20Leeds%2C%20Dortmund%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=Platz%20von%20Leeds%2C%20Dortmund%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        51.5152777,
+        7.4669076
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Weihnachtsstadt – Kleppingstraße",
+      "address": "Kleppingstraße, Dortmund, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=Kleppingstra%C3%9Fe%2C%20Dortmund%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=Kleppingstra%C3%9Fe%2C%20Dortmund%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        51.5113385,
+        7.4682643
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Weihnachtsstadt – Willy-Brandt-Platz",
+      "address": "Willy-Brandt-Platz, Dortmund, Germany",
+      "apple_maps": "https://maps.apple.com/?daddr=Willy-Brandt-Platz%2C%20Dortmund%2C%20Germany&dirflg=w",
+      "google_maps": "https://www.google.com/maps/dir/?api=1&destination=Willy-Brandt-Platz%2C%20Dortmund%2C%20Germany&travelmode=walking",
+      "coordinates": [
+        51.5150258,
+        7.4683508
+      ]
+    }
+  ]
+}

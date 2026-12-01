@@ -9,3 +9,6 @@
   .sheet:not(.expanded):not(.detail) { height: 30vh; min-height: 200px; }
   .map-actions { bottom: calc(30vh + 20px); }
 }
+.city-switch{position:absolute;z-index:500;top:88px;left:24px;display:flex;background:#fffdf7;border-radius:22px;padding:3px;box-shadow:0 3px 15px #304a361c}.city-switch button{border:0;border-radius:18px;padding:7px 12px;background:transparent;color:#536e5d;font-size:11px;font-weight:700}.city-switch button[aria-pressed=true]{background:#204c3e;color:#fffdf7}.map-label{top:132px}@media(min-width:700px){.city-switch{top:100px;left:32px}.map-label{top:145px}}
+
+.market-note{font-size:11px;line-height:1.45;color:#687e70;margin:0 0 12px}.market-note a{color:#315d47;font-weight:700}
